@@ -1,0 +1,14 @@
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Editor temporary files
+*.swp
+
+# Generated log files
+log_*.txt
